@@ -1,0 +1,250 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+#cont-grid {
+    width: 60%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 25% 75%;
+    grid-template-rows: 25% 50;
+    grid-template-areas: "header header"
+        "liens main "
+        "liens main "
+        "footer footer";
+}
+
+#github {
+    position: fixed;
+    top: 0.5%;
+    left: 86%;
+
+    a {
+        color: black;
+    }
+}
+
+header {
+    display: flex;
+    grid-area: header;
+    justify-content: center;
+    padding: 40px;
+    background-color: gainsboro;
+}
+
+#cont-liens-haut {
+    position: sticky;
+    top: 55%;
+    max-width: 100%;
+}
+
+#liens {
+    width: 90%;
+    grid-area: liens;
+    text-align: center;
+    background-color: gainsboro;
+
+    a {
+        text-decoration: none;
+        color: black;
+        /* Fonction clamp pour que mon les liens ne soient pas plus grand que l'élément */
+        font-size: clamp(0.25rem, 1vw, 1.5rem);
+    }
+
+    p {
+        font-size: 20px;
+        margin: 20px;
+        text-align: center;
+
+
+    }
+
+    #haut {
+        margin-top: 60px;
+        background-color: rgb(122, 122, 122);
+        padding-top: 20px;
+        padding-bottom: 20px;
+
+        a {
+            color: white;
+        }
+
+
+    }
+}
+
+#liens p:hover {
+    transform: scale(1.2);
+}
+
+#haut:hover {
+    transform: translateY(4px);
+}
+
+ion-icon {
+    transform: translateY(4px);
+}
+
+
+#cont-flex {
+    display: flex;
+}
+
+
+
+section {
+    padding: 40px;
+    border-bottom: 1px solid gray;
+
+    p {
+        font-size: large;
+        margin-top: 15px;
+    }
+
+    h3 {
+        margin-top: 30px;
+    }
+
+    li {
+        margin-left: 20px;
+        margin-top: 4px;
+        font-size: large;
+
+    }
+
+    h2 {
+        font-family: "Playfair Display";
+    }
+}
+
+li:nth-child(odd) {
+    background-color: rgb(228, 228, 228);
+}
+
+.images {
+    width: 200px;
+    margin: 15px;
+    box-shadow: 8px 8px 4px gray;
+}
+
+
+#cont-img-cap {
+    border-bottom: 1px solid gray;
+    display: flex;
+    align-items: center;
+}
+
+#intro {
+    text-align: center;
+}
+
+.playfair {
+    font-family: "Playfair Display";
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin: 40px;
+}
+
+#conf-vid {
+    text-align: center;
+
+    iframe {
+        margin: 30px;
+        max-width: 100%;
+        border: 4px solid gray;
+    }
+}
+
+#galerie {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+    img {
+        width: 35%;
+    }
+
+
+    #row1 {
+        display: flex;
+        flex-direction: row;
+        margin-top: 30px;
+        padding: 2px;
+        gap: 4px;
+    }
+
+    #row2 {
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 30px;
+        padding: 2px;
+        gap: 4px;
+
+    }
+}
+
+
+img:hover {
+    transform: scale(1.2);
+    transition-duration: 0.5s;
+    transition-timing-function: cubic-bezier();
+}
+
+iframe:hover {
+    transform: scale(1.1);
+    transition-duration: 2s;
+    transition-timing-function: cubic-bezier();
+}
+
+
+#formulaire {
+    margin: 50px;
+    box-shadow: 8px 8px 4px gray;
+
+    h2 {
+        text-align: center;
+    }
+}
+
+#formulaire-retour {
+    padding-top: 60px;
+    padding-bottom: 60px;
+
+}
+
+input,
+textarea {
+    width: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid gray;
+    transform: scale(1.01);
+}
+
+select {
+    width: 100%;
+}
+
+button {
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: gray;
+    color: white;
+    font-size: 20px;
+    font-family: "Playfair Display";
+}
+
+.champ {
+    margin: 10px;
+}
